@@ -22,11 +22,16 @@ PlaySoundTester gives players and server administrators a simple way to preview 
 
 ## Setup
 
-1. Download the JAR from the [Releases](https://github.com/Firestone82/PlaySoundTester/releases) page.
-2. Place it in your server's `plugins/` directory.
+1. Build the JAR with Maven:
+   ```bash
+   git clone https://github.com/Firestone82/play-sound-tester.git
+   cd play-sound-tester
+   mvn clean package
+   ```
+2. Place `target/PlaySoundTester-1.0.jar` in your server's `plugins/` directory.
 3. Restart the server.
 4. Run `/playsoundtester` or `/pst` in-game to open the sound browser.
 
 ## License
 
-MIT License
+[MIT](LICENSE)
